@@ -6,7 +6,7 @@ export function HomeCoreValuesSection() {
   const { values } = useTranslations('home');
 
   return (
-    <section className="py-16 md:py-24 px-6 bg-mist">
+    <section id="values" className="py-16 md:py-24 px-6 bg-mist">
       <div className="max-w-[1120px] mx-auto grid gap-10">
         <SectionHeading label={values.eyebrow} heading={values.heading} lede={values.subheading} />
 

@@ -36,7 +36,7 @@ function ServicesSection() {
   const services = useTranslations('services');
 
   return (
-    <section className="py-16 md:py-24 px-6 bg-white">
+    <section id="services" className="py-16 md:py-24 px-6 bg-white">
       <div className="max-w-[1120px] mx-auto grid gap-10">
         <SectionHeading label={teaser.badge} heading={teaser.heading} lede={teaser.subheading} />
 

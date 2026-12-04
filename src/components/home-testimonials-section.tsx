@@ -95,7 +95,7 @@ export function HomeTestimonialsSection() {
   const [lead, ...rest] = testimonials;
 
   return (
-    <section className="py-16 md:py-24 px-6 bg-white">
+    <section id="reviews" className="py-16 md:py-24 px-6 bg-white">
       <div className="max-w-[1120px] mx-auto grid gap-10">
         <SectionHeading label={t.badge} heading={t.heading} lede={t.subheading} />
 

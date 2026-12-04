@@ -17,7 +17,7 @@ export function HomeSecuritySection() {
   const { security } = useTranslations('home');
 
   return (
-    <section className="py-16 md:py-24 px-6 bg-ink text-white">
+    <section id="security" className="py-16 md:py-24 px-6 bg-ink text-white">
       <div className="max-w-[1120px] mx-auto grid gap-10">
         <SectionHeading label={security.eyebrow} heading={security.heading} lede={security.subheading} onInk />
 
