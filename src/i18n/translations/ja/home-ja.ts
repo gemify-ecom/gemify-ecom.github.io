@@ -153,6 +153,27 @@ export const homeJa: HomeDictionary = {
     ],
   },
 
+  /** Japanese translation of the security section. Needs native review. */
+  security: {
+    eyebrow: 'セキュリティとプライバシー',
+    heading: 'Shopifyのセキュリティ要件に準拠',
+    subheading: 'Shopifyがすべてのアプリに求める要件と、私たちの対応です。',
+    items: [
+      { requirement: '通信の暗号化', source: 'App Store の要件', practice: 'すべて HTTPS で通信します。' },
+      { requirement: '必要最小限の権限', source: 'App Store の要件', practice: '追加の権限は機能をオンにしたときだけ。' },
+      { requirement: 'プライバシー要求への対応', source: 'App Store の要件', practice: '要求に応じて顧客とショップのデータを削除します。' },
+      { requirement: 'すべてのリクエストを検証', source: 'Shopify のガイドライン', practice: 'まず Shopify の署名を確認します。' },
+      { requirement: 'クリックジャッキング対策', source: 'App Store の要件', practice: '管理画面は Shopify 管理画面の中でだけ開きます。' },
+      { requirement: 'API は自社サーバーからのみ', source: '期限：2026年11月20日', practice: '盗まれたトークンは他の場所では使えません。' },
+      { requirement: 'ストアフロントのサーバーを申告', source: '期限：2026年12月8日', practice: '通信先のサーバーはすべて Shopify に申告済みです。' },
+      { requirement: '有効期限付きトークン', source: '期限：2027年1月1日', practice: '短期間で自動的に失効するトークンを使います。' },
+      { requirement: 'アカウントの保護', source: 'Partner に必須', practice: 'すべてのアカウントで多要素認証を使っています。' },
+    ],
+    beyond: 'ストアフロントの計測は訪問者の同意後にのみ動作し、個人を特定しません。',
+    shopifyLink: 'Shopify の要件',
+    privacyLink: 'プライバシーポリシー',
+  },
+
   about: {
     heading: 'Gemifyについて',
     intro:

@@ -155,6 +155,27 @@ export const homeEn = {
     ],
   },
 
+  /** Shopify's app security requirements and how the apps meet them. Each row must stay true of every shipped app. */
+  security: {
+    eyebrow: 'Security and privacy',
+    heading: 'Built to Shopify\'s security rules',
+    subheading: 'Shopify\'s requirements for every app, and how we meet each one.',
+    items: [
+      { requirement: 'Encrypted connections', source: 'App Store requirement', practice: 'HTTPS everywhere, always.' },
+      { requirement: 'Only the access needed', source: 'App Store requirement', practice: 'Extra access only when you turn a feature on.' },
+      { requirement: 'Privacy requests honored', source: 'App Store requirement', practice: 'Customer and shop data removed on request.' },
+      { requirement: 'Every request verified', source: 'Shopify guideline', practice: 'Checked against Shopify\'s signature first.' },
+      { requirement: 'Clickjacking protection', source: 'App Store requirement', practice: 'Admin pages open only inside your Shopify admin.' },
+      { requirement: 'API locked to our servers', source: 'Deadline: Nov 20, 2026', practice: 'A stolen token is useless anywhere else.' },
+      { requirement: 'Storefront servers declared', source: 'Deadline: Dec 8, 2026', practice: 'Shopify knows every server our storefront code uses.' },
+      { requirement: 'Expiring access tokens', source: 'Deadline: Jan 1, 2027', practice: 'Short-lived tokens that expire on their own.' },
+      { requirement: 'Protected accounts', source: 'Required for Partners', practice: 'Multi-factor sign-in on every account.' },
+    ],
+    beyond: 'Storefront tracking waits for consent and never identifies visitors.',
+    shopifyLink: 'Shopify\'s requirements',
+    privacyLink: 'Privacy policy',
+  },
+
   about: {
     heading: 'About Gemify',
     intro:

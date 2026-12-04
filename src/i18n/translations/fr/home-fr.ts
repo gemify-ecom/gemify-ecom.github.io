@@ -154,6 +154,27 @@ export const homeFr: HomeDictionary = {
     ],
   },
 
+  /** French translation of the security section. Needs native review. */
+  security: {
+    eyebrow: 'Sécurité et confidentialité',
+    heading: 'Conçues selon les règles de sécurité de Shopify',
+    subheading: 'Les exigences de Shopify pour chaque app, et comment nous les respectons.',
+    items: [
+      { requirement: 'Connexions chiffrées', source: 'Exigence de l\'App Store', practice: 'HTTPS partout, toujours.' },
+      { requirement: 'Uniquement les accès nécessaires', source: 'Exigence de l\'App Store', practice: 'Accès supplémentaire seulement quand vous activez une fonction.' },
+      { requirement: 'Demandes de confidentialité traitées', source: 'Exigence de l\'App Store', practice: 'Données clients et boutique supprimées sur demande.' },
+      { requirement: 'Chaque requête vérifiée', source: 'Consigne de Shopify', practice: 'La signature de Shopify est vérifiée d\'abord.' },
+      { requirement: 'Protection contre le clickjacking', source: 'Exigence de l\'App Store', practice: 'L\'admin s\'ouvre uniquement dans votre admin Shopify.' },
+      { requirement: 'API limitée à nos serveurs', source: 'Échéance : 20/11/2026', practice: 'Un jeton volé est inutile ailleurs.' },
+      { requirement: 'Serveurs de la boutique déclarés', source: 'Échéance : 08/12/2026', practice: 'Shopify connaît chaque serveur utilisé par notre code.' },
+      { requirement: 'Jetons qui expirent', source: 'Échéance : 01/01/2027', practice: 'Des jetons de courte durée qui expirent seuls.' },
+      { requirement: 'Comptes protégés', source: 'Obligatoire pour les Partners', practice: 'Connexion multifacteur sur chaque compte.' },
+    ],
+    beyond: 'Le suivi en boutique attend le consentement et n\'identifie personne.',
+    shopifyLink: 'Exigences de Shopify',
+    privacyLink: 'Politique de confidentialité',
+  },
+
   about: {
     heading: 'À propos de Gemify',
     intro:

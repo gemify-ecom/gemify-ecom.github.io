@@ -153,6 +153,27 @@ export const homeDe: HomeDictionary = {
     ],
   },
 
+  /** German translation of the security section. Needs native review. */
+  security: {
+    eyebrow: 'Sicherheit und Datenschutz',
+    heading: 'Nach Shopifys Sicherheitsregeln gebaut',
+    subheading: 'Shopifys Anforderungen an jede App, und wie wir jede erfüllen.',
+    items: [
+      { requirement: 'Verschlüsselte Verbindungen', source: 'App-Store-Anforderung', practice: 'Überall und immer HTTPS.' },
+      { requirement: 'Nur nötige Zugriffe', source: 'App-Store-Anforderung', practice: 'Zusätzlicher Zugriff nur, wenn du eine Funktion einschaltest.' },
+      { requirement: 'Datenschutzanfragen erfüllt', source: 'App-Store-Anforderung', practice: 'Kunden- und Shopdaten werden auf Anfrage gelöscht.' },
+      { requirement: 'Jede Anfrage geprüft', source: 'Shopify-Richtlinie', practice: 'Zuerst wird Shopifys Signatur geprüft.' },
+      { requirement: 'Schutz vor Clickjacking', source: 'App-Store-Anforderung', practice: 'Admin-Seiten öffnen sich nur in deinem Shopify-Admin.' },
+      { requirement: 'API nur von unseren Servern', source: 'Frist: 20.11.2026', practice: 'Ein gestohlenes Token ist anderswo nutzlos.' },
+      { requirement: 'Storefront-Server angegeben', source: 'Frist: 08.12.2026', practice: 'Shopify kennt jeden Server unseres Storefront-Codes.' },
+      { requirement: 'Ablaufende Zugriffstokens', source: 'Frist: 01.01.2027', practice: 'Kurzlebige Tokens, die von selbst ablaufen.' },
+      { requirement: 'Geschützte Konten', source: 'Pflicht für Partner', practice: 'Mehrfaktor-Anmeldung auf jedem Konto.' },
+    ],
+    beyond: 'Storefront-Tracking wartet auf Einwilligung und identifiziert niemanden.',
+    shopifyLink: 'Shopifys Anforderungen',
+    privacyLink: 'Datenschutzerklärung',
+  },
+
   about: {
     heading: 'Über Gemify',
     intro:

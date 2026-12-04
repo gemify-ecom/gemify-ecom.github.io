@@ -154,6 +154,27 @@ export const homeEs: HomeDictionary = {
     ],
   },
 
+  /** Spanish translation of the security section. Needs native review. */
+  security: {
+    eyebrow: 'Seguridad y privacidad',
+    heading: 'Hechas según las reglas de seguridad de Shopify',
+    subheading: 'Los requisitos de Shopify para cada app, y cómo cumplimos cada uno.',
+    items: [
+      { requirement: 'Conexiones cifradas', source: 'Requisito de la App Store', practice: 'HTTPS en todo momento.' },
+      { requirement: 'Solo el acceso necesario', source: 'Requisito de la App Store', practice: 'Acceso extra solo al activar una función.' },
+      { requirement: 'Solicitudes de privacidad atendidas', source: 'Requisito de la App Store', practice: 'Datos de clientes y tiendas eliminados a petición.' },
+      { requirement: 'Cada solicitud verificada', source: 'Directriz de Shopify', practice: 'Primero se comprueba la firma de Shopify.' },
+      { requirement: 'Protección contra clickjacking', source: 'Requisito de la App Store', practice: 'El admin solo se abre dentro de tu admin de Shopify.' },
+      { requirement: 'API solo desde nuestros servidores', source: 'Fecha límite: 20/11/2026', practice: 'Un token robado no sirve en ningún otro lugar.' },
+      { requirement: 'Servidores de la tienda declarados', source: 'Fecha límite: 8/12/2026', practice: 'Shopify conoce cada servidor que usa nuestro código.' },
+      { requirement: 'Tokens que caducan', source: 'Fecha límite: 1/1/2027', practice: 'Tokens de corta duración que caducan solos.' },
+      { requirement: 'Cuentas protegidas', source: 'Obligatorio para Partners', practice: 'Inicio de sesión multifactor en cada cuenta.' },
+    ],
+    beyond: 'El seguimiento en la tienda espera el consentimiento y nunca identifica a nadie.',
+    shopifyLink: 'Requisitos de Shopify',
+    privacyLink: 'Política de privacidad',
+  },
+
   about: {
     heading: 'Sobre Gemify',
     intro:

@@ -3,6 +3,7 @@ import { ContactSection } from '../components/home-contact-section';
 import { HomeHeroSection } from '../components/home-hero-section';
 import { HomeAppsSection } from '../components/home-apps-section';
 import { HomeCoreValuesSection } from '../components/home-core-values-section';
+import { HomeSecuritySection } from '../components/home-security-section';
 import { HomeTestimonialsSection } from '../components/home-testimonials-section';
 import { ArrowRight } from 'lucide-react';
 import { SectionHeading } from '../components/section-heading';
@@ -76,6 +77,7 @@ export function HomePage() {
       <HomeHeroSection />
       <HomeAppsSection />
       <HomeCoreValuesSection />
+      <HomeSecuritySection />
       <HomeTestimonialsSection />
       <AboutSection />
       <ServicesSection />
