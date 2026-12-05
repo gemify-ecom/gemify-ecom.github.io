@@ -11,6 +11,7 @@ import { BulkDeleteOrdersScreencastPage } from './pages/bulk-delete-orders-scree
 import { LlmsTxtPage } from './pages/llms-txt-page';
 import { LlmsTxtScreencastPage } from './pages/llms-txt-screencast-page';
 import { JapanMultishipScreencastPage } from './pages/japan-multiship-screencast-page';
+import { BestStoreLocatorPage } from './pages/best-store-locator-page';
 import { BestStoreLocatorHelpPage } from './pages/best-store-locator-help-page';
 import { BestStoreLocatorScreencastPage } from './pages/best-store-locator-screencast-page';
 import { CheckoutProbePage } from './pages/checkout-probe-page';
@@ -37,7 +38,7 @@ const APP_PAGES: Record<AppId, { detail: ReactElement; screencast?: ReactElement
   llmsTxt: { detail: <LlmsTxtPage />, screencast: <LlmsTxtScreencastPage /> },
   japanMultiship: { detail: <ComingSoonAppPage app="japanMultiship" />, screencast: <JapanMultishipScreencastPage /> },
   bestStoreLocator: {
-    detail: <ComingSoonAppPage app="bestStoreLocator" />,
+    detail: <BestStoreLocatorPage />,
     screencast: <BestStoreLocatorScreencastPage />,
     help: <BestStoreLocatorHelpPage />,
   },

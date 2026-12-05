@@ -53,7 +53,7 @@ export const seoEs: SeoDictionary = {
     bestStoreLocator: {
       title: 'Simple Store Locator: mapa de tiendas sin clave de API | Gemify',
       description:
-        'Próximamente en la Shopify App Store. Mapa con búsqueda de sus tiendas o distribuidores: mapas integrados, importación CSV con vista previa y abiertas ahora.',
+        'Gratis en la Shopify App Store. Mapa con búsqueda de sus tiendas o distribuidores: mapas integrados, importación CSV con vista previa y abiertas ahora.',
     },
     checkoutProbe: {
       title: 'Checkout Probe: prueba de checkout WebMCP para Shopify | Gemify',

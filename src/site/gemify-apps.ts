@@ -21,7 +21,7 @@ export type AppId =
  * has a detail page; the others are marked `comingSoon` below. Remove an id
  * from the exclusion (and its `comingSoon` flag) once its listing is live.
  */
-export type ListedAppId = Exclude<AppId, 'japanMultiship' | 'bestStoreLocator'>;
+export type ListedAppId = Exclude<AppId, 'japanMultiship'>;
 
 export interface AppPlan {
   /** Plan name exactly as the App Store lists it. */
@@ -96,7 +96,6 @@ export const GEMIFY_APPS = {
     ],
   },
   bestStoreLocator: {
-    comingSoon: true,
     path: '/apps/best-store-locator',
     // The listing was created as Best Store Locator, so the slug keeps that name.
     appStoreUrl: 'https://apps.shopify.com/best-store-locator',

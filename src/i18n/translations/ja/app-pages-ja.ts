@@ -401,7 +401,7 @@ export const appPagesJa: AppPagesDictionary = {
     ],
     ctaHeading: 'ストアでSimple Store Locatorを使いませんか?',
     ctaBody:
-      'Simple Store LocatorはまだShopifyアプリストアに掲載されていません。ストアでのご利用をご希望の場合は、メッセージでお知らせください。',
+      'Shopifyアプリストアから無料でインストールできます。無料プランは最大5拠点まで。APIキーや地図サービスのアカウントは不要です。',
   },
   checkoutProbe: {
     title: 'Checkout Probe',

@@ -397,7 +397,7 @@ export const appPagesEn = {
     ],
     ctaHeading: 'Want Simple Store Locator for Your Store?',
     ctaBody:
-      'Simple Store Locator is not on the Shopify App Store yet. Send us a message if you would like to use it in your store.',
+      'Install it free from the Shopify App Store. The free plan covers up to 5 locations, with no API keys or map accounts to set up.',
   },
   checkoutProbe: {
     title: 'Checkout Probe',

@@ -51,7 +51,7 @@ export const seoEn = {
     bestStoreLocator: {
       title: 'Simple Store Locator: Store Map for Shopify, No API Key | Gemify',
       description:
-        'Coming soon to the Shopify App Store. A searchable map of your stores, stockists, or dealers with built-in maps, CSV import with preview, and open-now search.',
+        'Free on the Shopify App Store. A searchable map of your stores, stockists, or dealers with built-in maps, CSV import with preview, and open-now search.',
     },
     checkoutProbe: {
       title: 'Checkout Probe: WebMCP Checkout Test for Shopify | Gemify',

@@ -53,7 +53,7 @@ export const seoDe: SeoDictionary = {
     bestStoreLocator: {
       title: 'Simple Store Locator: Filialkarte für Shopify ohne API-Key | Gemify',
       description:
-        'Bald im Shopify App Store. Durchsuchbare Karte Ihrer Filialen und Händler: integrierte Karten, CSV-Import mit Vorschau, Suche nach geöffneten Filialen.',
+        'Kostenlos im Shopify App Store. Durchsuchbare Karte Ihrer Filialen und Händler: integrierte Karten, CSV-Import mit Vorschau, Suche nach geöffneten Filialen.',
     },
     checkoutProbe: {
       title: 'Checkout Probe: WebMCP-Checkout-Test für Shopify | Gemify',

@@ -53,7 +53,7 @@ export const seoJa: SeoDictionary = {
     bestStoreLocator: {
       title: 'Simple Store Locator: APIキー不要のShopify店舗マップ | Gemify',
       description:
-        'Shopifyアプリストアに近日公開予定。店舗、取扱店、販売代理店を検索可能な地図で表示。地図機能を内蔵し、プレビュー付きCSVインポート、営業中の店舗検索に対応。',
+        'Shopifyアプリストアで無料公開中。店舗、取扱店、販売代理店を検索可能な地図で表示。地図機能を内蔵し、プレビュー付きCSVインポート、営業中の店舗検索に対応。',
     },
     checkoutProbe: {
       title: 'Checkout Probe: ShopifyのWebMCPチェックアウトテスト | Gemify',

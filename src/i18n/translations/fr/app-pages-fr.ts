@@ -404,7 +404,7 @@ export const appPagesFr: AppPagesDictionary = {
     ],
     ctaHeading: 'Simple Store Locator vous intéresse pour votre boutique ?',
     ctaBody:
-      'Simple Store Locator n’est pas encore disponible sur le Shopify App Store. Envoyez-nous un message si vous souhaitez l’utiliser dans votre boutique.',
+      'Installez-la gratuitement depuis le Shopify App Store. Le forfait gratuit couvre jusqu’à 5 emplacements, sans clé API ni compte de cartographie.',
   },
   checkoutProbe: {
     title: 'Checkout Probe',
