@@ -98,8 +98,8 @@ export const GEMIFY_APPS = {
   bestStoreLocator: {
     comingSoon: true,
     path: '/apps/best-store-locator',
-    // Live only once the listing is.
-    appStoreUrl: 'https://apps.shopify.com/gemify-store-locator',
+    // The listing was created as Best Store Locator, so the slug keeps that name.
+    appStoreUrl: 'https://apps.shopify.com/best-store-locator',
     icon: '/resources/best_store_locator.png',
     plans: [
       { name: 'Free', price: 0 },
